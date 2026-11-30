@@ -108,5 +108,3 @@ _Preencher com o que o grupo realmente fez. Exemplo:_ Usamos o Claude (Anthropic
 - [x] Nenhuma senha ou chave no código
 # 🚀 RetémJá — prevendo quem vai cancelar (NeuroStartup)
 
-**Atividade Prática 4 · Inteligência Artificial e Machine Learning · Prof. Hercules Ramos · FMU**
-**Desafio 2 — Prever cancelamento de clientes** (inspiração: Vivo, Claro, streaming)
