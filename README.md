@@ -106,5 +106,5 @@ _Preencher com o que o grupo realmente fez. Exemplo:_ Usamos o Claude (Anthropic
 - [x] `MODEL_CARD.md` com o "não usar para"
 - [ ] Declaração de uso de IA revisada pelo grupo
 - [x] Nenhuma senha ou chave no código
-# 🚀 RetémJá — prevendo quem vai cancelar (NeuroStartup)
+
 
